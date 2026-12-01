@@ -1,5 +1,26 @@
 img {
-    width: 100px;
-    height: 100px;
+    width: 200px;
+    height: 200px;
     border-radius: 50%;
+}
+
+p, h1, h2, nav, a, header {
+    text-align: center;
+}
+
+section {
+    background-color: #6f4f8585;
+}
+
+nav {
+    background-color: #6f4f85;
+    padding: 20px;
+}
+
+.arriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
 }
